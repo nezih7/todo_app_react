@@ -1,0 +1,147 @@
+body {
+  background-image: url("./public/bgim.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: rgb(255, 153, 0);
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #00000063;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+.dark-mode {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  background-image: none;
+}
+body.dark-mode .bg-body-tertiary {
+  background-color: #333 !important;
+  color: white;
+}
+body.dark-mode .form-control {
+  background-color: #555;
+  color: white;
+  border: 1px solid #777;
+}
+body.dark-mode .form-control::placeholder {
+  color: #ccc;
+}
+body.dark-mode .list-group-item {
+  background-color: #444;
+  color: white;
+  border: 1px solid #666;
+}
+body.dark-mode .list-group-item:hover {
+  background-color: #555;
+}
+body.dark-mode .btn-primary {
+  background-color: #0069d9;
+  border-color: #0062cc;
+}
+body.dark-mode .btn-primary:hover {
+  background-color: #005cbf;
+  border-color: #0056b3;
+}
+body.dark-mode .btn-primary:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.5);
+}
+body.dark-mode .btn-primary:active {
+  background-color: #004085;
+  border-color: #003768;
+}
+body.dark-mode .btn-primary:disabled {
+  background-color: #0069d9;
+  border-color: #0062cc;
+  opacity: 0.65;
+}
+body.dark-mode .btn-secondary {
+  background-color: #6c757d;
+  border-color: #6c757d;
+}
+body.dark-mode .btn-secondary:hover {
+  background-color: #5a6268;
+  border-color: #545b62;
+}
+body.dark-mode .btn-secondary:focus {
+  box-shadow: 0 0 0 0.2rem rgba(108, 117, 125, 0.5);
+}
+body.dark-mode .btn-secondary:active {
+  background-color: #343a40;
+  border-color: #23272b;
+}
+body.dark-mode .btn-secondary:disabled {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  opacity: 0.65;
+}
+body.dark-mode .navbar {
+  background-color: #333;
+}
+body.dark-mode .navbar .navbar-brand,
+body.dark-mode .navbar .nav-link {
+  color: white;
+}
+body.dark-mode .navbar .nav-link:hover {
+  color: #ddd;
+}
+body.dark-mode .container-fluid {
+  background-color: #333;
+}
